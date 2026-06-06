@@ -1,0 +1,109 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout
+  title="About Us | Licensed Plumbers in Indore — Indore Plumber Service"
+  description="Licensed, experienced plumbing team serving Indore and nearby cities. 10+ years experience, 2,000+ jobs completed, trusted by homeowners and builders. Learn about us."
+>
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">About Us</span>
+      <h1>Licensed Plumbers — Trusted Across Indore</h1>
+      <p>10+ years serving Indore homes and businesses. We built our reputation on showing up, doing it right, and standing behind our work.</p>
+    </div>
+  </section>
+
+  <section class="section-pad" style="background:var(--white)">
+    <div class="container">
+      <div class="about-grid reveal">
+        <div>
+          <span class="eyebrow">Who We Are</span>
+          <h2>Indore's Professional Plumbing Team</h2>
+          <span class="heading-rule"></span>
+          <p style="color:var(--steel);margin-bottom:1.25rem">We are a team of licensed, uniformed plumbers based in Indore — working across the city and nearby towns including Dewas, Ujjain, Pithampur, Mhow and Rau.</p>
+          <p style="color:var(--steel);margin-bottom:1.25rem">We started with a simple commitment: be the plumber in Indore that people actually call again. That means picking up the phone at midnight, giving honest quotes before starting, and leaving every site clean and dry.</p>
+          <p style="color:var(--steel)">Today we work with homeowners, apartment residents, builders, and commercial property managers — from a single tap replacement to complete new-construction plumbing for multi-storey buildings.</p>
+        </div>
+        <div>
+          <div class="about-img">
+            <div class="img-placeholder" style="height:100%;min-height:280px;flex-direction:column;gap:0.5rem">
+              <svg width="48" height="48" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 0 0-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 0 1 5.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 0 1 9.288 0M15 7a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"/></svg>
+              <span>Team photo</span>
+              <small style="font-size:0.7rem;color:rgba(255,255,255,0.3)">(place in /public/images/team.jpg)</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="stats-strip">
+    <div class="container">
+      <div class="stats-grid reveal">
+        <div><div class="stat-number">10+</div><div class="stat-label">Years in Indore</div></div>
+        <div><div class="stat-number">2,000+</div><div class="stat-label">Jobs Completed</div></div>
+        <div><div class="stat-number">24/7</div><div class="stat-label">Emergency Line</div></div>
+        <div><div class="stat-number">5</div><div class="stat-label">Cities Covered</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Guarantees -->
+  <section class="section-pad" style="background:var(--mist)">
+    <div class="container">
+      <div class="reveal">
+        <span class="eyebrow">Our Guarantees</span>
+        <h2>What We Promise Every Customer</h2>
+        <span class="heading-rule"></span>
+      </div>
+      <div class="why-grid">
+        {[
+          { title: 'Licensed & insured', desc: 'Fully licensed plumbers — safe to work in your home and qualifying for building compliance.' },
+          { title: 'Uniformed team', desc: 'You\'ll know who we are when we arrive. Professional appearance, respectful work.' },
+          { title: 'Upfront pricing always', desc: 'We quote before we start. The price you agree to is the price you pay — no additions.' },
+          { title: 'Work warranty', desc: 'Every job comes with a warranty. If something isn\'t right, we come back and fix it.' },
+          { title: 'Tidy site', desc: 'We work clean and leave clean. No mess left for you to deal with.' },
+          { title: '24/7 emergency response', desc: 'We maintain an emergency line — call us at 3am, we pick up.' },
+        ].map((item) => (
+          <div class="why-item reveal">
+            <div class="why-item__icon">
+              <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0 1 12 2.944a11.955 11.955 0 0 1-8.618 3.04A12.02 12.02 0 0 0 3 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            </div>
+            <div>
+              <h3>{item.title}</h3>
+              <p>{item.desc}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Service areas -->
+  <section class="section-pad" style="background:var(--white)">
+    <div class="container reveal">
+      <span class="eyebrow">Where We Work</span>
+      <h2>Serving Indore &amp; Nearby Cities</h2>
+      <span class="heading-rule"></span>
+      <p style="color:var(--steel);margin-bottom:1.5rem">We're a service-area business — no shopfront, but we come to you across all of Indore and the surrounding region.</p>
+      <p style="color:var(--ink)">
+        <strong>Indore</strong> — Vijay Nagar, Palasia, Sudama Nagar, Annapurna, Bhawarkua, Nanda Nagar, MR-10, Scheme 54, AB Road, Rau and all localities.<br/><br/>
+        <strong>Nearby cities:</strong> Dewas · Ujjain · Pithampur · Mhow · Rau
+      </p>
+    </div>
+  </section>
+
+  <section class="cta-band" style="background:var(--deep-sea)">
+    <div class="container">
+      <h2>Work With Indore's Trusted Plumber</h2>
+      <p>Call or WhatsApp — emergency or appointment. We're here.</p>
+      <div class="cta-band__btns">
+        <a href="tel:+91XXXXXXXXXX" class="btn btn-primary">Call Now</a>
+        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20need%20a%20plumber%20in%20Indore" class="btn btn-whatsapp" target="_blank" rel="noopener">WhatsApp Us</a>
+        <a href="/contact" class="btn btn-outline">Send a Message</a>
+      </div>
+    </div>
+  </section>
+</Layout>

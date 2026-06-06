@@ -1,0 +1,387 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const services = [
+  { icon: 'emergency', name: 'Emergency Plumbing', desc: 'Burst pipes, leaks, blockages — 24/7.', href: '/services/emergency-plumbing' },
+  { icon: 'construction', name: 'New Construction Plumbing', desc: 'Complete piping for homes & buildings.', href: '/services/new-construction-plumbing' },
+  { icon: 'bathroom', name: 'Bathroom & Kitchen Fitting', desc: 'Taps, mixers, sinks, fixtures.', href: '/services/bathroom-kitchen-fitting' },
+  { icon: 'leak', name: 'Leak Detection & Repair', desc: 'Find and fix hidden leaks fast.', href: '/services/leak-detection-repair' },
+  { icon: 'pipe', name: 'Pipe Fitting & Replacement', desc: 'CPVC, PVC, GI — done right.', href: '/services' },
+  { icon: 'geyser', name: 'Geyser / Water Heater', desc: 'Installation & repair.', href: '/services' },
+  { icon: 'tank', name: 'Water Tank Installation & Cleaning', desc: 'Safe, hygienic water.', href: '/services' },
+  { icon: 'drainage', name: 'Drainage & Blockage Clearing', desc: 'Fast, mess-free.', href: '/services' },
+  { icon: 'pump', name: 'Motor & Pump Fitting', desc: 'Borewell and pressure pumps.', href: '/services' },
+  { icon: 'waterproof', name: 'Bathroom Waterproofing', desc: 'Stop leaks before they start.', href: '/services' },
+  { icon: 'amc', name: 'AMC for Buildings & Societies', desc: 'Annual maintenance contracts.', href: '/services' },
+];
+
+const whyItems = [
+  { title: '24/7 emergency response', desc: "We pick up when others don't.", icon: 'clock' },
+  { title: 'Licensed, uniformed plumbers', desc: 'Professional, respectful, clean.', icon: 'badge' },
+  { title: 'Upfront pricing', desc: 'Quoted before we start, no surprises.', icon: 'price' },
+  { title: 'Work warranty', desc: 'We stand behind every job.', icon: 'warranty' },
+  { title: 'New construction specialists', desc: 'Trusted by builders and contractors.', icon: 'building' },
+  { title: 'All of Indore + nearby cities', desc: 'Local and fast.', icon: 'location' },
+];
+
+const areas = [
+  { name: 'Vijay Nagar', href: '/service-areas' },
+  { name: 'Palasia', href: '/service-areas' },
+  { name: 'Sudama Nagar', href: '/service-areas' },
+  { name: 'Annapurna', href: '/service-areas' },
+  { name: 'Bhawarkua', href: '/service-areas' },
+  { name: 'Nanda Nagar', href: '/service-areas' },
+  { name: 'MR-10', href: '/service-areas' },
+  { name: 'Scheme 54', href: '/service-areas' },
+  { name: 'AB Road', href: '/service-areas' },
+  { name: 'Rau', href: '/service-areas/rau' },
+  { name: 'Dewas', href: '/service-areas/dewas' },
+  { name: 'Ujjain', href: '/service-areas/ujjain' },
+  { name: 'Pithampur', href: '/service-areas/pithampur' },
+  { name: 'Mhow', href: '/service-areas/mhow' },
+];
+---
+
+<Layout
+  title="Plumber in Indore | 24/7 Emergency Plumbing Services | Indore Plumber Service"
+  description="Fast, licensed plumber in Indore. 24/7 emergency plumbing, new construction, bathroom fitting, leak repair & more. Upfront pricing. Call now."
+>
+
+  <!-- 7.2 Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero__inner">
+        <div class="hero__content reveal">
+          <span class="eyebrow">Indore &amp; Nearby · Licensed Plumbing Experts</span>
+          <h1>Indore's Trusted Plumber — <em>Repairs, Fittings &amp; New Construction Plumbing</em></h1>
+          <p>Fast, clean, reliable plumbing for homes, buildings and businesses across Indore. Emergency service 24/7. Upfront pricing, work you can trust.</p>
+          <div class="hero__btns">
+            <a href="tel:+91XXXXXXXXXX" class="btn btn-primary">
+              <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2 3h4l2 5-2.5 1.5a11 11 0 0 0 8 8L15 14l5 2v4a2 2 0 0 1-2 2A18 18 0 0 1 2 5a2 2 0 0 1 2-2z"/></svg>
+              Call Now
+            </a>
+            <a href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20need%20a%20plumber%20in%20Indore%20for%20" class="btn btn-whatsapp" target="_blank" rel="noopener">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+              WhatsApp Us
+            </a>
+          </div>
+          <div class="trust-chips">
+            <span class="trust-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              24/7 Emergency
+            </span>
+            <span class="trust-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Licensed Plumbers
+            </span>
+            <span class="trust-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Upfront Pricing
+            </span>
+            <span class="trust-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Work Warranty
+            </span>
+          </div>
+        </div>
+        <div class="hero__image">
+          <div class="hero__image-placeholder">
+            <svg width="64" height="64" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2z"/><path d="M8 12h8M12 8v8"/></svg>
+            <span>Professional plumber photo</span>
+            <small style="font-size:0.7rem;color:rgba(255,255,255,0.3)">(place in /public/images/hero-plumber.jpg)</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7.3 Stats Strip -->
+  <section class="stats-strip">
+    <div class="container">
+      <div class="stats-grid reveal">
+        <div>
+          <div class="stat-number">10+</div>
+          <div class="stat-label">Years Experience</div>
+        </div>
+        <div>
+          <div class="stat-number">2,000+</div>
+          <div class="stat-label">Jobs Completed</div>
+        </div>
+        <div>
+          <div class="stat-number">24/7</div>
+          <div class="stat-label">Emergency Service</div>
+        </div>
+        <div>
+          <div class="stat-number">[X]-Month</div>
+          <div class="stat-label">Work Warranty</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7.4 Services Grid -->
+  <section class="section-pad" style="background:var(--white)">
+    <div class="container">
+      <div class="reveal">
+        <span class="eyebrow">What We Do</span>
+        <h2>Plumbing Services in Indore</h2>
+        <span class="heading-rule"></span>
+        <p style="color:var(--steel)"><em>From a midnight leak to a full building's plumbing — one trusted team.</em></p>
+      </div>
+      <div class="services-grid">
+        {services.map((s, i) => (
+          <a href={s.href} class="service-card reveal" style={`animation-delay:${i * 0.05}s`}>
+            <div class="service-card__icon">
+              {s.icon === 'emergency' && <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v4m0 4h.01M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/></svg>}
+              {s.icon === 'construction' && <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path stroke-linecap="round" d="M3 9h18M9 21V9"/></svg>}
+              {s.icon === 'bathroom' && <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 12h16v2a8 8 0 0 1-16 0v-2z"/><path stroke-linecap="round" d="M6 12V6a2 2 0 0 1 2-2h0a2 2 0 0 1 2 2v1"/></svg>}
+              {s.icon === 'leak' && <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>}
+              {s.icon === 'pipe' && <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M3 6h6v12H3zM15 6h6v12h-6zM9 12h6"/></svg>}
+              {s.icon === 'geyser' && <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707M12 21a9 9 0 1 1 0-18 9 9 0 0 1 0 18z"/></svg>}
+              {s.icon === 'tank' && <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="14" rx="2"/><path stroke-linecap="round" d="M8 17v2m8-2v2M4 10h16"/></svg>}
+              {s.icon === 'drainage' && <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m0 0l-4-4m4 4l4-4M4 8h16"/></svg>}
+              {s.icon === 'pump' && <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path stroke-linecap="round" d="M3 12h6m6 0h6M12 3v6m0 6v6"/></svg>}
+              {s.icon === 'waterproof' && <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 17h18M3 17V7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10"/><path stroke-linecap="round" d="M7 17v2m10-2v2"/></svg>}
+              {s.icon === 'amc' && <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path stroke-linecap="round" d="M9 12l2 2 4-4"/></svg>}
+            </div>
+            <h3>{s.name}</h3>
+            <p>{s.desc}</p>
+          </a>
+        ))}
+      </div>
+      <div style="text-align:center;margin-top:2.5rem">
+        <a href="/services" class="btn btn-outline-dark">View All Services →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA after Services -->
+  <section class="cta-band">
+    <div class="container">
+      <h2>Need a Plumber in Indore Right Now?</h2>
+      <p>24/7 emergency service. We pick up, we show up, we fix it.</p>
+      <div class="cta-band__btns">
+        <a href="tel:+91XXXXXXXXXX" class="btn btn-primary">
+          <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2 3h4l2 5-2.5 1.5a11 11 0 0 0 8 8L15 14l5 2v4a2 2 0 0 1-2 2A18 18 0 0 1 2 5a2 2 0 0 1 2-2z"/></svg>
+          Call Now — +91 XXXXX XXXXX
+        </a>
+        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20need%20a%20plumber%20in%20Indore%20for%20" class="btn btn-whatsapp" target="_blank" rel="noopener">WhatsApp Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7.5 Why Choose Us -->
+  <section class="section-pad" style="background:var(--mist)">
+    <div class="container">
+      <div class="reveal">
+        <span class="eyebrow">Why Choose Us</span>
+        <h2>The Best Plumber in Indore — Here's Why</h2>
+        <span class="heading-rule"></span>
+      </div>
+      <div class="why-grid">
+        {whyItems.map((item, i) => (
+          <div class="why-item reveal" style={`animation-delay:${i * 0.07}s`}>
+            <div class="why-item__icon">
+              {item.icon === 'clock' && <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>}
+              {item.icon === 'badge' && <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0 1 12 2.944a11.955 11.955 0 0 1-8.618 3.04A12.02 12.02 0 0 0 3 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>}
+              {item.icon === 'price' && <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 14l2-2 2 2 4-4m-9 6H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-3"/></svg>}
+              {item.icon === 'warranty' && <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0 1 12 2.944a11.955 11.955 0 0 1-8.618 3.04A12.02 12.02 0 0 0 3 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>}
+              {item.icon === 'building' && <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v16m14 0H5m14 0h2M5 21H3"/><path d="M9 7h6M9 11h6M9 15h6"/></svg>}
+              {item.icon === 'location' && <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 0 1-2.828 0l-4.243-4.243a8 8 0 1 1 11.314 0z"/><circle cx="12" cy="11" r="3"/></svg>}
+            </div>
+            <div>
+              <h3>{item.title}</h3>
+              <p>{item.desc}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 7.6 How It Works -->
+  <section class="section-pad" style="background:var(--white)">
+    <div class="container">
+      <div class="reveal">
+        <span class="eyebrow">Simple Process</span>
+        <h2>How It Works</h2>
+        <span class="heading-rule"></span>
+      </div>
+      <div class="steps-grid">
+        <div class="step-item reveal">
+          <div class="step-number">01</div>
+          <h3>Call or WhatsApp</h3>
+          <p>Tell us the problem — we listen, ask the right questions and mobilise fast.</p>
+        </div>
+        <div class="step-item reveal">
+          <div class="step-number">02</div>
+          <h3>Free Assessment & Upfront Quote</h3>
+          <p>We diagnose and price it clearly before any work starts. No hidden charges.</p>
+        </div>
+        <div class="step-item reveal">
+          <div class="step-number">03</div>
+          <h3>Fast, Clean Fix</h3>
+          <p>Done right, site left tidy. We respect your home as if it were our own.</p>
+        </div>
+        <div class="step-item reveal">
+          <div class="step-number">04</div>
+          <h3>Warranty</h3>
+          <p>Backed after we leave. If there's an issue, we come back — no argument.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA after How It Works -->
+  <section class="cta-band">
+    <div class="container">
+      <h2>Get a Free Assessment Today</h2>
+      <p>Plumbing problem in Indore? We're one call away — 24/7.</p>
+      <div class="cta-band__btns">
+        <a href="tel:+91XXXXXXXXXX" class="btn btn-primary">Call Now</a>
+        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20need%20a%20plumber%20in%20Indore%20for%20" class="btn btn-whatsapp" target="_blank" rel="noopener">WhatsApp Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7.7 Our Work -->
+  <section class="section-pad" style="background:var(--mist)">
+    <div class="container">
+      <div class="reveal">
+        <span class="eyebrow">Our Work</span>
+        <h2>Before &amp; After — Real Plumbing Jobs in Indore</h2>
+        <span class="heading-rule"></span>
+        <p style="color:var(--steel)">New Construction · Bathroom Fitting · Leak Repairs · Drainage</p>
+      </div>
+      <div class="work-grid" style="margin-top:2.5rem">
+        {[
+          { title: 'New Construction Plumbing', loc: 'Vijay Nagar', cat: 'New Construction' },
+          { title: 'Bathroom Fitting', loc: 'Palasia', cat: 'Bathroom Fitting' },
+          { title: 'Leak Detection & Repair', loc: 'Sudama Nagar', cat: 'Leak Repairs' },
+          { title: 'Drainage Clearing', loc: 'Annapurna', cat: 'Drainage' },
+        ].map((w, i) => (
+          <div class="work-card reveal" style={`animation-delay:${i * 0.08}s`}>
+            <div class="work-card__imgs">
+              <div class="work-card__img-wrap">
+                <div class="img-placeholder" aria-label={`Before — ${w.title} plumber work in Indore`}></div>
+                <span class="work-card__label work-card__label--before">Before</span>
+              </div>
+              <div class="work-card__img-wrap">
+                <div class="img-placeholder" aria-label={`After — ${w.title} completed by Indore plumber`} style="background:linear-gradient(135deg,var(--copper) 0%,var(--marine) 100%)"></div>
+                <span class="work-card__label work-card__label--after">After</span>
+              </div>
+            </div>
+            <div class="work-card__info">
+              <h3>{w.title}</h3>
+              <p>{w.loc}, Indore · {w.cat}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+      <div style="text-align:center;margin-top:2.5rem">
+        <a href="/our-work" class="btn btn-outline-dark">See More of Our Work →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7.8 Reviews -->
+  <section class="section-pad" style="background:var(--white)">
+    <div class="container">
+      <div class="reveal">
+        <span class="eyebrow">Customer Reviews</span>
+        <h2>What Our Customers Say</h2>
+        <span class="heading-rule"></span>
+        <p style="color:var(--steel);font-size:0.85rem">Reviews will be replaced with real Google reviews once the client provides them.</p>
+      </div>
+      <div class="reviews-grid">
+        {[
+          { text: 'Had a pipe burst at 2am and they arrived within the hour. Fixed it cleanly and professionally. Very fair price.', author: 'Rahul S., Vijay Nagar' },
+          { text: 'Complete bathroom fitting for my new flat. Neat work, CPVC lines done properly, no leakage issues. Highly recommended.', author: 'Priya M., Palasia' },
+          { text: 'Found a hidden leak under the floor that two other plumbers missed. They traced it, repaired it, minimal breaking. Excellent.', author: 'Amit K., Scheme 54' },
+          { text: 'Installed a new geyser and replaced old GI pipes with CPVC. On time, on budget, left no mess. Will call again.', author: 'Sunita V., Annapurna' },
+          { text: 'AMC for our society building. Very responsive team, regular maintenance done properly every quarter.', author: 'Sanjay P., MR-10 Society' },
+          { text: 'Emergency drain blockage on a Sunday morning — sorted within 2 hours. Very professional service.', author: 'Deepak T., Sudama Nagar' },
+        ].map((r, i) => (
+          <div class="review-card reveal" style={`animation-delay:${i * 0.06}s`}>
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"{r.text}"</p>
+            <div class="review-author">
+              {r.author}
+              <span class="review-sample-badge">Sample</span>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 7.9 Service Areas -->
+  <section class="section-pad" style="background:var(--deep-sea)">
+    <div class="container">
+      <div class="reveal">
+        <span class="eyebrow" style="color:var(--copper-soft)">Where We Work</span>
+        <h2 style="color:var(--white)">Plumber Service Areas — Indore &amp; Nearby Cities</h2>
+        <span class="heading-rule"></span>
+        <p style="color:rgba(255,255,255,0.7)">We serve all of Indore and nearby cities. <em>Service-area business — no street address required.</em></p>
+      </div>
+      <div class="areas-grid" style="margin-top:2rem">
+        {areas.map((area, i) => (
+          <a href={area.href} class="area-chip reveal" style={`animation-delay:${i * 0.04}s;background:rgba(255,255,255,0.06);border-color:rgba(255,255,255,0.12);color:rgba(255,255,255,0.88)`}>
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 0 1-2.828 0l-4.243-4.243a8 8 0 1 1 11.314 0z"/><circle cx="12" cy="11" r="3"/></svg>
+            {area.name}
+          </a>
+        ))}
+      </div>
+      <div style="text-align:center;margin-top:2.5rem">
+        <a href="/service-areas" class="btn btn-outline">View All Service Areas →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7.10 FAQ -->
+  <section class="section-pad" style="background:var(--white)">
+    <div class="container" style="max-width:780px">
+      <div class="reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2>Frequently Asked Questions</h2>
+        <span class="heading-rule"></span>
+      </div>
+      <div class="faq-list reveal">
+        {[
+          { q: 'Do you offer emergency plumbing in Indore?', a: 'Yes — 24/7 across Indore for leaks, bursts and blockages. We pick up when others don\'t.' },
+          { q: 'Which areas do you cover?', a: 'All of Indore plus Dewas, Ujjain, Pithampur, Mhow and Rau. Within Indore we cover all major localities including Vijay Nagar, Palasia, Sudama Nagar, Annapurna, Bhawarkua, MR-10 and more.' },
+          { q: 'Do you do new construction plumbing?', a: 'Yes — complete piping layout for new homes, buildings and commercial sites. We\'re trusted by builders and contractors across Indore.' },
+          { q: 'How is pricing decided?', a: 'We assess first and give an upfront quote before any work starts. No surprises — what we quote is what you pay.' },
+          { q: 'Do you provide a warranty?', a: 'Yes — a work warranty on all our repairs and installations. We stand behind every job.' },
+          { q: 'How fast can you come?', a: 'For emergencies, as fast as possible — typically within 1–2 hours across Indore. Otherwise same-day or next-day by appointment.' },
+          { q: 'Do you handle building/society AMCs?', a: 'Yes — annual maintenance contracts for apartments and societies. Regular inspection, priority emergency response, and quarterly maintenance.' },
+        ].map((item) => (
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              {item.q}
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer">{item.a}</div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 7.11 Final CTA Band -->
+  <section class="cta-band" style="background:var(--deep-sea)">
+    <div class="container">
+      <h2>Plumbing Problem in Indore?</h2>
+      <p>We're one call away — 24/7. Licensed plumbers, upfront pricing, work warranty.</p>
+      <div class="cta-band__btns">
+        <a href="tel:+91XXXXXXXXXX" class="btn btn-primary">
+          <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2 3h4l2 5-2.5 1.5a11 11 0 0 0 8 8L15 14l5 2v4a2 2 0 0 1-2 2A18 18 0 0 1 2 5a2 2 0 0 1 2-2z"/></svg>
+          Call Now
+        </a>
+        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20need%20a%20plumber%20in%20Indore%20for%20" class="btn btn-whatsapp" target="_blank" rel="noopener">WhatsApp Us</a>
+        <a href="/contact" class="btn btn-outline">Send a Message</a>
+      </div>
+    </div>
+  </section>
+
+</Layout>

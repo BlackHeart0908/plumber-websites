@@ -1,0 +1,127 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const services = [
+  {
+    name: 'Emergency Plumbing',
+    slug: 'emergency-plumbing',
+    desc: 'Burst pipes, leaks, blockages — 24/7 emergency response across Indore.',
+    keywords: ['emergency plumber Indore', '24/7 plumber', 'burst pipe repair'],
+  },
+  {
+    name: 'New Construction Plumbing',
+    slug: 'new-construction-plumbing',
+    desc: 'Complete CPVC/PVC piping for new homes, apartments and commercial buildings.',
+    keywords: ['new construction plumbing Indore', 'building plumbing contractor', 'CPVC piping'],
+  },
+  {
+    name: 'Bathroom & Kitchen Fitting',
+    slug: 'bathroom-kitchen-fitting',
+    desc: 'Taps, mixers, sinks, showers, basins and concealed pipe fitting.',
+    keywords: ['bathroom fitting Indore', 'kitchen plumbing', 'tap installation'],
+  },
+  {
+    name: 'Leak Detection & Repair',
+    slug: 'leak-detection-repair',
+    desc: 'Hidden leaks found and fixed fast — minimal breakage, permanent repair.',
+    keywords: ['water leakage repair Indore', 'pipe leak detection', 'hidden leak fix'],
+  },
+  {
+    name: 'Pipe Fitting & Replacement',
+    slug: null,
+    desc: 'CPVC, PVC, GI pipe fitting and replacement for any residential or commercial job.',
+    keywords: ['pipe fitting Indore', 'CPVC piping', 'PVC pipes'],
+  },
+  {
+    name: 'Geyser / Water Heater',
+    slug: null,
+    desc: 'Geyser installation, repair, and replacement — all brands.',
+    keywords: ['geyser installation Indore', 'water heater repair'],
+  },
+  {
+    name: 'Water Tank Installation & Cleaning',
+    slug: null,
+    desc: 'Overhead and underground tank installation, cleaning, and disinfection.',
+    keywords: ['water tank cleaning Indore', 'tank installation'],
+  },
+  {
+    name: 'Drainage & Blockage Clearing',
+    slug: null,
+    desc: 'Blocked drains cleared fast — kitchen, bathroom, and main drainage lines.',
+    keywords: ['drainage cleaning Indore', 'blockage removal', 'drain unblocking'],
+  },
+  {
+    name: 'Motor & Pump Fitting',
+    slug: null,
+    desc: 'Borewell motor installation, pressure pump fitting, and repair.',
+    keywords: ['motor pump fitting Indore', 'borewell pump'],
+  },
+  {
+    name: 'Bathroom Waterproofing',
+    slug: null,
+    desc: 'Stop leaks before they cause damage — bathroom and terrace waterproofing.',
+    keywords: ['bathroom waterproofing Indore'],
+  },
+  {
+    name: 'AMC for Buildings & Societies',
+    slug: null,
+    desc: 'Annual maintenance contracts — regular inspection, priority response, quarterly servicing.',
+    keywords: ['AMC plumbing Indore', 'plumbing contractor Indore'],
+  },
+];
+---
+
+<Layout
+  title="Plumbing Services in Indore | Emergency, Construction, Bathroom & More"
+  description="Complete plumbing services in Indore — emergency plumbing 24/7, new construction, bathroom fitting, leak detection, geyser installation, AMC and more. Licensed team."
+>
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">What We Do</span>
+      <h1>Plumbing Services in Indore</h1>
+      <p>From a midnight emergency to a full building's plumbing — one licensed team covering all of Indore and nearby cities.</p>
+      <div style="display:flex;gap:0.75rem;flex-wrap:wrap;margin-top:1.5rem">
+        <a href="tel:+91XXXXXXXXXX" class="btn btn-primary">Call Now</a>
+        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20need%20a%20plumber%20in%20Indore%20for%20" class="btn btn-whatsapp" target="_blank" rel="noopener">WhatsApp Us</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad" style="background:var(--white)">
+    <div class="container">
+      <div class="services-grid">
+        {services.map((s) => (
+          <div class="service-card reveal">
+            <h3 style="margin-bottom:0.5rem">
+              {s.slug
+                ? <a href={`/services/${s.slug}`} style="color:var(--deep-sea);text-decoration:none">{s.name}</a>
+                : s.name}
+            </h3>
+            <p style="color:var(--steel);font-size:0.875rem;margin-bottom:1rem">{s.desc}</p>
+            <div style="display:flex;flex-wrap:wrap;gap:0.35rem">
+              {s.keywords.slice(0,2).map(kw => (
+                <span style="font-size:0.7rem;padding:0.2rem 0.55rem;background:var(--mist);border-radius:2rem;color:var(--steel)">{kw}</span>
+              ))}
+            </div>
+            {s.slug && (
+              <div style="margin-top:1rem">
+                <a href={`/services/${s.slug}`} style="font-size:0.85rem;font-weight:700;color:var(--copper)">Learn more →</a>
+              </div>
+            )}
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="container">
+      <h2>Book a Plumber in Indore</h2>
+      <p>Call or WhatsApp — we respond fast, work clean, and back it with a warranty.</p>
+      <div class="cta-band__btns">
+        <a href="tel:+91XXXXXXXXXX" class="btn btn-primary">Call Now</a>
+        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20need%20a%20plumber%20in%20Indore%20for%20" class="btn btn-whatsapp" target="_blank" rel="noopener">WhatsApp Us</a>
+      </div>
+    </div>
+  </section>
+</Layout>

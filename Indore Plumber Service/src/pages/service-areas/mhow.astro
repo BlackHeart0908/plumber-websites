@@ -1,0 +1,57 @@
+---
+import Layout from '../../layouts/Layout.astro';
+---
+
+<Layout
+  title="Plumber in Mhow | All Plumbing Services — 24/7 Emergency"
+  description="Need a plumber in Mhow? Fast, licensed plumbing services — emergency 24/7, bathroom fitting, leak repair, new construction. Upfront pricing. Call now."
+>
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Plumber in Mhow</span>
+      <h1>Plumber in Mhow — Fast, Licensed, 24/7</h1>
+      <p>Need a plumber in Mhow? Our licensed team provides all plumbing services — emergency response, new construction, bathroom fitting, leak repair and more.</p>
+      <div style="display:flex;gap:0.75rem;flex-wrap:wrap;margin-top:1.5rem">
+        <a href="tel:+91XXXXXXXXXX" class="btn btn-primary">Call Now</a>
+        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20need%20a%20plumber%20in%20Mhow" class="btn btn-whatsapp" target="_blank" rel="noopener">WhatsApp Us</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad" style="background:var(--white)">
+    <div class="container">
+      <div class="reveal">
+        <span class="eyebrow">Mhow Plumbing</span>
+        <h2>All Plumbing Services in Mhow</h2>
+        <span class="heading-rule"></span>
+        <p style="color:var(--steel);margin-bottom:2rem">Whether you're in a cantonment quarter, a new colony, or an old Mhow bungalow — we handle all plumbing with the same professional approach.</p>
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.25rem">
+          {[
+            { t: '24/7 Emergency', d: 'Burst pipes, blockages, leaks — we respond day or night.' },
+            { t: 'New Construction', d: 'Full plumbing for new homes and buildings in Mhow.' },
+            { t: 'Bathroom Fitting', d: 'Taps, mixers, showers, concealed piping.' },
+            { t: 'Leak Detection', d: 'Hidden leaks found and fixed with minimal disruption.' },
+            { t: 'Pipe Replacement', d: 'Old GI pipes replaced with modern CPVC/PVC.' },
+            { t: 'Geyser & Pump', d: 'Geyser installation, motor and pump fitting.' },
+          ].map(item => (
+            <div class="card">
+              <h3 style="font-size:1rem;margin-bottom:0.4rem">{item.t}</h3>
+              <p style="font-size:0.875rem;color:var(--steel)">{item.d}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band" style="background:var(--deep-sea)">
+    <div class="container">
+      <h2>Plumber in Mhow — Call or WhatsApp</h2>
+      <p>Fast response, licensed team, upfront pricing, work warranty.</p>
+      <div class="cta-band__btns">
+        <a href="tel:+91XXXXXXXXXX" class="btn btn-primary">Call Now</a>
+        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20need%20a%20plumber%20in%20Mhow" class="btn btn-whatsapp" target="_blank" rel="noopener">WhatsApp Us</a>
+      </div>
+    </div>
+  </section>
+</Layout>

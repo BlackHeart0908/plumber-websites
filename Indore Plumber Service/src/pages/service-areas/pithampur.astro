@@ -1,0 +1,57 @@
+---
+import Layout from '../../layouts/Layout.astro';
+---
+
+<Layout
+  title="Plumber in Pithampur | Industrial & Residential Plumbing Services"
+  description="Licensed plumber in Pithampur for industrial and residential plumbing. Emergency 24/7, new construction, pipe fitting, leak repair. Fast response. Call now."
+>
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Plumber in Pithampur</span>
+      <h1>Plumber in Pithampur — Industrial &amp; Residential</h1>
+      <p>Plumbing services for Pithampur's industrial and residential areas. Fast response from our Indore team, licensed plumbers, all plumbing work covered.</p>
+      <div style="display:flex;gap:0.75rem;flex-wrap:wrap;margin-top:1.5rem">
+        <a href="tel:+91XXXXXXXXXX" class="btn btn-primary">Call Now</a>
+        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20need%20a%20plumber%20in%20Pithampur" class="btn btn-whatsapp" target="_blank" rel="noopener">WhatsApp Us</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad" style="background:var(--white)">
+    <div class="container">
+      <div class="reveal">
+        <span class="eyebrow">Pithampur Services</span>
+        <h2>Plumbing Services in Pithampur</h2>
+        <span class="heading-rule"></span>
+        <p style="color:var(--steel);margin-bottom:2rem">Pithampur is home to a mix of industrial facilities, worker housing, and growing residential areas. We serve all sectors with reliable, professional plumbing.</p>
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.25rem">
+          {[
+            { t: 'Emergency Plumbing', d: '24/7 response — even for industrial facilities in Pithampur.' },
+            { t: 'New Construction', d: 'Complete piping for new residential or commercial builds.' },
+            { t: 'Pipe Fitting & Repair', d: 'CPVC, PVC, GI — all materials handled.' },
+            { t: 'Leak Detection', d: 'Hidden pipe leaks found and repaired with minimal disruption.' },
+            { t: 'Bathroom & Kitchen', d: 'Fixtures, taps, mixers, and concealed piping.' },
+            { t: 'AMC Contracts', d: 'Annual maintenance for buildings, societies, and facilities.' },
+          ].map(item => (
+            <div class="card">
+              <h3 style="font-size:1rem;margin-bottom:0.4rem">{item.t}</h3>
+              <p style="font-size:0.875rem;color:var(--steel)">{item.d}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band" style="background:var(--deep-sea)">
+    <div class="container">
+      <h2>Plumber in Pithampur</h2>
+      <p>Licensed, fast, upfront pricing. Call or WhatsApp anytime.</p>
+      <div class="cta-band__btns">
+        <a href="tel:+91XXXXXXXXXX" class="btn btn-primary">Call Now</a>
+        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20need%20a%20plumber%20in%20Pithampur" class="btn btn-whatsapp" target="_blank" rel="noopener">WhatsApp Us</a>
+      </div>
+    </div>
+  </section>
+</Layout>

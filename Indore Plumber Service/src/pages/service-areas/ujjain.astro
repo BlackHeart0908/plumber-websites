@@ -1,0 +1,69 @@
+---
+import Layout from '../../layouts/Layout.astro';
+---
+
+<Layout
+  title="Plumber in Ujjain | 24/7 Emergency & All Plumbing Services"
+  description="Reliable plumber in Ujjain. Emergency plumbing 24/7, new construction, bathroom fitting, pipe repair and all plumbing services in Ujjain. Licensed team. Call now."
+>
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Plumber in Ujjain</span>
+      <h1>Plumber in Ujjain — Reliable, Licensed, 24/7</h1>
+      <p>Looking for a trusted plumber in Ujjain? We provide 24/7 emergency plumbing, new construction, bathroom fitting, leak repair and all plumbing services across Ujjain.</p>
+      <div style="display:flex;gap:0.75rem;flex-wrap:wrap;margin-top:1.5rem">
+        <a href="tel:+91XXXXXXXXXX" class="btn btn-primary">Call Now</a>
+        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20need%20a%20plumber%20in%20Ujjain" class="btn btn-whatsapp" target="_blank" rel="noopener">WhatsApp Us</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad" style="background:var(--white)">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start">
+        <div class="reveal">
+          <span class="eyebrow">Ujjain Plumbing Services</span>
+          <h2>All Plumbing Services in Ujjain</h2>
+          <span class="heading-rule"></span>
+          <p style="color:var(--steel);margin-bottom:1.5rem">From old city homes to new constructions in Ujjain — we handle all plumbing jobs with the same professional standards as our Indore service.</p>
+          <ul style="display:flex;flex-direction:column;gap:0.75rem">
+            {[
+              '24/7 emergency plumber in Ujjain',
+              'New construction plumbing',
+              'Bathroom & kitchen fitting',
+              'Pipe repair — CPVC, PVC, GI',
+              'Water leakage detection & repair',
+              'Geyser installation',
+              'Drainage & blockage clearing',
+              'Water tank cleaning',
+              'Motor & pump fitting',
+            ].map(item => (
+              <li style="display:flex;align-items:center;gap:0.6rem;font-size:0.9rem;color:var(--ink)">
+                <svg width="16" height="16" fill="none" stroke="var(--copper)" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                {item}
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div class="reveal">
+          <div style="background:var(--deep-sea);border-radius:4px;padding:1.5rem;text-align:center">
+            <p style="color:rgba(255,255,255,0.7);font-size:0.85rem;margin-bottom:0.75rem">Emergency or appointment — we're here</p>
+            <a href="tel:+91XXXXXXXXXX" class="btn btn-primary" style="width:100%;justify-content:center;margin-bottom:0.65rem">Call +91 XXXXX XXXXX</a>
+            <a href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20need%20a%20plumber%20in%20Ujjain" class="btn btn-whatsapp" style="width:100%;justify-content:center" target="_blank" rel="noopener">WhatsApp Us</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band" style="background:var(--deep-sea)">
+    <div class="container">
+      <h2>Plumber in Ujjain — Call or WhatsApp</h2>
+      <p>Licensed plumbers, fast response, upfront pricing, work warranty.</p>
+      <div class="cta-band__btns">
+        <a href="tel:+91XXXXXXXXXX" class="btn btn-primary">Call Now</a>
+        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20need%20a%20plumber%20in%20Ujjain" class="btn btn-whatsapp" target="_blank" rel="noopener">WhatsApp Us</a>
+      </div>
+    </div>
+  </section>
+</Layout>

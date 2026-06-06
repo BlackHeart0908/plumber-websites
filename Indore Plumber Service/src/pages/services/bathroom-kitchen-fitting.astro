@@ -1,0 +1,101 @@
+---
+import Layout from '../../layouts/Layout.astro';
+---
+
+<Layout
+  title="Bathroom & Kitchen Fitting in Indore | Taps, Mixers, Sinks & Fixtures"
+  description="Professional bathroom and kitchen fitting in Indore. Taps, mixers, showers, wash basins, concealed piping. Neat, reliable, warranted work. Call now."
+>
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Bathroom &amp; Kitchen Fitting · Indore</span>
+      <h1>Bathroom &amp; Kitchen Plumber in Indore</h1>
+      <p>New installation, renovation, or a simple fixture swap — taps, mixers, showers, basins, sinks and concealed pipe work done neatly and right the first time.</p>
+      <div style="display:flex;gap:0.75rem;flex-wrap:wrap;margin-top:1.5rem">
+        <a href="tel:+91XXXXXXXXXX" class="btn btn-primary">Call Now</a>
+        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20need%20bathroom%20or%20kitchen%20plumbing%20in%20Indore" class="btn btn-whatsapp" target="_blank" rel="noopener">WhatsApp Us</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad" style="background:var(--white)">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:2.5rem">
+        <div class="reveal">
+          <span class="eyebrow">Bathroom Fitting</span>
+          <h2>Bathroom Plumbing in Indore</h2>
+          <span class="heading-rule"></span>
+          <ul style="display:flex;flex-direction:column;gap:0.75rem;margin-bottom:1.5rem">
+            {[
+              'Concealed piping (CP fitting)',
+              'Shower and mixer installation',
+              'Western and Indian toilet fitting',
+              'Wash basin and vanity installation',
+              'Bathtub plumbing',
+              'Geyser line installation',
+              'Hot & cold angle valves',
+              'Drain and P-trap fitting',
+              'Complete bathroom renovation plumbing',
+            ].map(item => (
+              <li style="display:flex;align-items:center;gap:0.6rem;font-size:0.9rem;color:var(--ink)">
+                <svg width="16" height="16" fill="none" stroke="var(--copper)" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                {item}
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div class="reveal">
+          <span class="eyebrow">Kitchen Fitting</span>
+          <h2>Kitchen Plumbing in Indore</h2>
+          <span class="heading-rule"></span>
+          <ul style="display:flex;flex-direction:column;gap:0.75rem;margin-bottom:1.5rem">
+            {[
+              'Kitchen sink installation',
+              'Mixer tap and faucet fitting',
+              'Under-sink plumbing',
+              'Washing machine connection',
+              'RO / water purifier connection',
+              'Drain line and trap installation',
+              'Water supply concealed piping',
+              'Old tap and fixture replacement',
+            ].map(item => (
+              <li style="display:flex;align-items:center;gap:0.6rem;font-size:0.9rem;color:var(--ink)">
+                <svg width="16" height="16" fill="none" stroke="var(--copper)" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                {item}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+
+      <div style="background:var(--mist);border-radius:4px;padding:2rem;margin-top:1rem" class="reveal">
+        <h3 style="color:var(--deep-sea);margin-bottom:1rem">Our Bathroom &amp; Kitchen Work Standard</h3>
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem">
+          {[
+            { t: 'Neat concealed work', d: 'Pipes hidden correctly — no exposed pipe runs in finished bathrooms.' },
+            { t: 'Proper water pressure', d: 'Lines sized correctly for good flow at all fixtures.' },
+            { t: 'Zero-leak testing', d: 'All joints pressure-tested before tiling and closing walls.' },
+            { t: 'Site left clean', d: 'We remove all debris and leave your bathroom ready to use.' },
+          ].map(item => (
+            <div>
+              <strong style="color:var(--deep-sea);font-size:0.9rem">{item.t}</strong>
+              <p style="color:var(--steel);font-size:0.825rem;max-width:100%;margin-top:0.25rem">{item.d}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band" style="background:var(--deep-sea)">
+    <div class="container">
+      <h2>Bathroom or Kitchen Plumbing in Indore?</h2>
+      <p>New installation or renovation — get it done right. Call or WhatsApp for a free assessment.</p>
+      <div class="cta-band__btns">
+        <a href="tel:+91XXXXXXXXXX" class="btn btn-primary">Call Now</a>
+        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20need%20bathroom%20or%20kitchen%20plumbing%20in%20Indore" class="btn btn-whatsapp" target="_blank" rel="noopener">WhatsApp Us</a>
+      </div>
+    </div>
+  </section>
+</Layout>

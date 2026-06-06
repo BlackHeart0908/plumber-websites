@@ -1,0 +1,57 @@
+---
+import Layout from '../../layouts/Layout.astro';
+---
+
+<Layout
+  title="Plumber in Rau, Indore | All Plumbing Services Near Rau"
+  description="Local plumber serving Rau, Indore. Emergency plumbing 24/7, bathroom fitting, leak repair, pipe work. Licensed team, upfront pricing. Call now."
+>
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Plumber in Rau</span>
+      <h1>Plumber in Rau, Indore — Local &amp; Fast</h1>
+      <p>Your local plumber for Rau and surrounding areas. Emergency response, new construction, bathroom fitting and all plumbing services. Licensed team, upfront pricing.</p>
+      <div style="display:flex;gap:0.75rem;flex-wrap:wrap;margin-top:1.5rem">
+        <a href="tel:+91XXXXXXXXXX" class="btn btn-primary">Call Now</a>
+        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20need%20a%20plumber%20in%20Rau%20Indore" class="btn btn-whatsapp" target="_blank" rel="noopener">WhatsApp Us</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad" style="background:var(--white)">
+    <div class="container">
+      <div class="reveal">
+        <span class="eyebrow">Rau Plumbing Services</span>
+        <h2>Plumbing Services in Rau, Indore</h2>
+        <span class="heading-rule"></span>
+        <p style="color:var(--steel);margin-bottom:2rem">Rau is one of Indore's fastest-growing areas — with new housing colonies and commercial development. We serve both new builds and existing homes across Rau.</p>
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.25rem">
+          {[
+            { t: '24/7 Emergency Plumbing', d: 'Call any time for urgent plumbing in Rau.' },
+            { t: 'New Construction', d: 'Piping for Rau\'s new housing projects and colonies.' },
+            { t: 'Bathroom & Kitchen', d: 'Taps, mixers, basins, concealed piping.' },
+            { t: 'Leak Detection', d: 'Find and fix hidden leaks without unnecessary breaking.' },
+            { t: 'Pipe Fitting', d: 'CPVC, PVC, GI pipe work done right.' },
+            { t: 'Water Tank & Drainage', d: 'Tank cleaning, installation, drain clearing.' },
+          ].map(item => (
+            <div class="card">
+              <h3 style="font-size:1rem;margin-bottom:0.4rem">{item.t}</h3>
+              <p style="font-size:0.875rem;color:var(--steel)">{item.d}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band" style="background:var(--deep-sea)">
+    <div class="container">
+      <h2>Need a Plumber in Rau?</h2>
+      <p>Fast local response. Licensed plumbers. Call or WhatsApp.</p>
+      <div class="cta-band__btns">
+        <a href="tel:+91XXXXXXXXXX" class="btn btn-primary">Call Now</a>
+        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20need%20a%20plumber%20in%20Rau%20Indore" class="btn btn-whatsapp" target="_blank" rel="noopener">WhatsApp Us</a>
+      </div>
+    </div>
+  </section>
+</Layout>

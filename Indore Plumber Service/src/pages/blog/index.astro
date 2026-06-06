@@ -1,0 +1,55 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { getCollection } from 'astro:content';
+
+const posts = await getCollection('blog');
+const sorted = posts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+
+function formatDate(date: Date) {
+  return date.toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' });
+}
+---
+
+<Layout
+  title="Plumbing Tips & Guides | Indore Plumber Service Blog"
+  description="Plumbing guides and tips for Indore homeowners — emergency advice, pipe types, water tank maintenance, and more from your local licensed plumber."
+>
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Plumbing Guides</span>
+      <h1>Plumbing Tips &amp; Guides for Indore Homes</h1>
+      <p>Practical advice from Indore's licensed plumbers — emergency tips, pipe selection, maintenance guides and more.</p>
+    </div>
+  </section>
+
+  <section class="section-pad" style="background:var(--white)">
+    <div class="container">
+      <div class="blog-grid">
+        {sorted.map((post) => (
+          <a href={`/blog/${post.id}`} class="blog-card reveal" style="text-decoration:none">
+            <div class="blog-card__img">
+              <div class="img-placeholder" style="height:100%;min-height:160px"></div>
+            </div>
+            <div class="blog-card__body">
+              <div class="blog-card__date">{formatDate(post.data.pubDate)}</div>
+              <h2 class="blog-card__title">{post.data.title}</h2>
+              <p class="blog-card__excerpt">{post.data.description}</p>
+              <div style="margin-top:0.75rem;font-size:0.85rem;font-weight:700;color:var(--copper)">Read more →</div>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band" style="background:var(--deep-sea)">
+    <div class="container">
+      <h2>Need a Plumber in Indore?</h2>
+      <p>Stop reading — call us. 24/7 emergency service, same-day appointments.</p>
+      <div class="cta-band__btns">
+        <a href="tel:+91XXXXXXXXXX" class="btn btn-primary">Call Now</a>
+        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20need%20a%20plumber%20in%20Indore" class="btn btn-whatsapp" target="_blank" rel="noopener">WhatsApp Us</a>
+      </div>
+    </div>
+  </section>
+</Layout>

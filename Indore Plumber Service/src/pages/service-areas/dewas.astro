@@ -1,0 +1,86 @@
+---
+import Layout from '../../layouts/Layout.astro';
+---
+
+<Layout
+  title="Plumber in Dewas | 24/7 Plumbing Services — Indore Plumber Service"
+  description="Looking for a plumber in Dewas? We provide emergency plumbing, new construction, bathroom fitting and all plumbing services in Dewas. Licensed team. Call now."
+>
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Plumber in Dewas</span>
+      <h1>Plumber in Dewas — Emergency &amp; All Plumbing Services</h1>
+      <p>Looking for a plumber in Dewas? Our licensed team provides 24/7 emergency plumbing, new construction, bathroom fitting and all residential and industrial plumbing services across Dewas.</p>
+      <div style="display:flex;gap:0.75rem;flex-wrap:wrap;margin-top:1.5rem">
+        <a href="tel:+91XXXXXXXXXX" class="btn btn-primary">Call Now</a>
+        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20need%20a%20plumber%20in%20Dewas" class="btn btn-whatsapp" target="_blank" rel="noopener">WhatsApp Us</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad" style="background:var(--white)">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start">
+        <div class="reveal">
+          <span class="eyebrow">Dewas Plumbing Services</span>
+          <h2>All Plumbing Services in Dewas</h2>
+          <span class="heading-rule"></span>
+          <p style="color:var(--steel);margin-bottom:1.5rem">We serve residential homes, apartment buildings, and industrial/commercial properties in Dewas. Same licensed team, same standards as our Indore service.</p>
+          <ul style="display:flex;flex-direction:column;gap:0.75rem">
+            {[
+              'Emergency plumbing — 24/7',
+              'New construction plumbing',
+              'Bathroom & kitchen fitting',
+              'Pipe fitting & replacement (CPVC/PVC/GI)',
+              'Leak detection & repair',
+              'Geyser / water heater installation',
+              'Water tank cleaning & installation',
+              'Drainage & blockage clearing',
+              'Motor & pump fitting',
+              'AMC for buildings',
+            ].map(item => (
+              <li style="display:flex;align-items:center;gap:0.6rem;font-size:0.9rem;color:var(--ink)">
+                <svg width="16" height="16" fill="none" stroke="var(--copper)" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                {item}
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div class="reveal">
+          <div style="background:var(--mist);border-radius:4px;padding:2rem;margin-bottom:1.25rem">
+            <h3 style="color:var(--deep-sea);margin-bottom:1rem">Why Dewas Customers Choose Us</h3>
+            <ul style="display:flex;flex-direction:column;gap:0.75rem">
+              {[
+                'Local knowledge of Dewas building types',
+                'Fast response from our Indore base',
+                'Same licensed, uniformed team',
+                'Upfront pricing — no travel charge surprises',
+                'Work warranty on all jobs',
+              ].map(item => (
+                <li style="display:flex;gap:0.6rem;font-size:0.875rem;color:var(--ink)">
+                  <svg width="16" height="16" fill="none" stroke="var(--copper)" stroke-width="2.5" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:0.2rem"><polyline points="20 6 9 17 4 12"/></svg>
+                  {item}
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div style="background:var(--deep-sea);border-radius:4px;padding:1.5rem;text-align:center">
+            <p style="color:rgba(255,255,255,0.7);font-size:0.85rem;margin-bottom:0.75rem">Plumber in Dewas — Call Now</p>
+            <a href="tel:+91XXXXXXXXXX" class="btn btn-primary" style="width:100%;justify-content:center">+91 XXXXX XXXXX</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band" style="background:var(--deep-sea)">
+    <div class="container">
+      <h2>Need a Plumber in Dewas?</h2>
+      <p>Call or WhatsApp — fast response, licensed team, upfront pricing.</p>
+      <div class="cta-band__btns">
+        <a href="tel:+91XXXXXXXXXX" class="btn btn-primary">Call Now</a>
+        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20need%20a%20plumber%20in%20Dewas" class="btn btn-whatsapp" target="_blank" rel="noopener">WhatsApp Us</a>
+      </div>
+    </div>
+  </section>
+</Layout>

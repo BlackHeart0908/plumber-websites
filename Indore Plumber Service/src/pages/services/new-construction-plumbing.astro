@@ -1,0 +1,120 @@
+---
+import Layout from '../../layouts/Layout.astro';
+---
+
+<Layout
+  title="New Construction Plumbing in Indore | Building Plumbing Contractor"
+  description="Licensed new construction plumbing contractor in Indore. Complete CPVC/PVC piping layouts for homes, apartments and commercial buildings. Trusted by builders. Call now."
+>
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">New Construction Plumbing · Indore</span>
+      <h1>New Construction Plumbing Contractor in Indore</h1>
+      <p>Complete piping for new homes, apartments and commercial buildings. CPVC/PVC/GI — designed right, installed to last. Trusted by builders and contractors across Indore.</p>
+      <div style="display:flex;gap:0.75rem;flex-wrap:wrap;margin-top:1.5rem">
+        <a href="tel:+91XXXXXXXXXX" class="btn btn-primary">Call Us</a>
+        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20need%20a%20quote%20for%20new%20construction%20plumbing%20in%20Indore" class="btn btn-whatsapp" target="_blank" rel="noopener">WhatsApp for Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad" style="background:var(--white)">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start">
+        <div class="reveal">
+          <span class="eyebrow">Scope of Work</span>
+          <h2>What's Included in New Construction Plumbing</h2>
+          <span class="heading-rule"></span>
+          <p style="color:var(--steel);margin-bottom:1.5rem">Whether it's a single villa, a multi-storey apartment, or a commercial complex — we plan and execute the complete plumbing infrastructure.</p>
+
+          <ul style="display:flex;flex-direction:column;gap:0.85rem">
+            {[
+              'Full piping layout design (cold & hot water)',
+              'CPVC hot water lines from geysers',
+              'PVC cold water supply network',
+              'Underground drainage and sewage lines',
+              'Toilet and bathroom rough-in work',
+              'Kitchen plumbing rough-in',
+              'GI to CPVC/PVC upgrades for old buildings',
+              'Roof and terrace drain points',
+              'Overhead and sump tank connections',
+              'Pressure testing before plastering',
+            ].map(item => (
+              <li style="display:flex;align-items:center;gap:0.6rem;font-size:0.95rem;color:var(--ink)">
+                <svg width="18" height="18" fill="none" stroke="var(--copper)" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                {item}
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div class="reveal">
+          <div style="background:var(--mist);border-radius:4px;padding:2rem;margin-bottom:1.25rem">
+            <h3 style="color:var(--deep-sea);margin-bottom:1rem">Why Builders Choose Us</h3>
+            <ul style="display:flex;flex-direction:column;gap:0.75rem">
+              {[
+                'Experienced with residential & commercial new builds',
+                'We work with your construction timeline',
+                'Proper material selection — no shortcuts',
+                'Documentation and pressure-test certificates',
+                'Post-handover warranty on all plumbing work',
+                'AMC available for the completed building',
+              ].map(item => (
+                <li style="display:flex;gap:0.6rem;font-size:0.875rem;color:var(--ink)">
+                  <svg width="16" height="16" fill="none" stroke="var(--copper)" stroke-width="2.5" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:0.2rem"><polyline points="20 6 9 17 4 12"/></svg>
+                  {item}
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div style="background:var(--deep-sea);border-radius:4px;padding:1.5rem">
+            <h4 style="color:var(--white);margin-bottom:0.5rem">Planning a new build in Indore?</h4>
+            <p style="color:rgba(255,255,255,0.7);font-size:0.85rem;margin-bottom:1rem">Get a detailed scope and quote before work starts.</p>
+            <div style="display:flex;flex-direction:column;gap:0.65rem">
+              <a href="tel:+91XXXXXXXXXX" class="btn btn-primary" style="justify-content:center">Call for Quote</a>
+              <a href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20need%20a%20quote%20for%20new%20construction%20plumbing%20in%20Indore" class="btn btn-whatsapp" style="justify-content:center" target="_blank" rel="noopener">WhatsApp Details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad" style="background:var(--mist)">
+    <div class="container" style="max-width:780px">
+      <div class="reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2>New Construction Plumbing — Questions</h2>
+        <span class="heading-rule"></span>
+      </div>
+      <div class="faq-list reveal">
+        {[
+          { q: 'When in the construction stage should plumbing start?', a: 'Plumbing rough-in work (laying pipes before plastering) should start once the slab is poured and walls are raised. We coordinate with your civil contractor to sequence the work correctly.' },
+          { q: 'CPVC or PVC — what do you recommend for new homes?', a: 'For hot water lines (geyser outlets), always CPVC. For cold water supply, either works — CPVC is a bit more expensive but more durable. Drainage is always PVC. We specify the right material for each line.' },
+          { q: 'Do you work in Pithampur and Dewas for new construction?', a: 'Yes — we cover new construction projects in Pithampur industrial area, Dewas, Mhow, Ujjain and surrounding areas, not just Indore.' },
+          { q: 'Can you take over plumbing for a building under construction midway?', a: 'Yes, we assess what\'s been done, correct any issues, and complete the remaining work. We document everything properly.' },
+        ].map(item => (
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              {item.q}
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer">{item.a}</div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band" style="background:var(--deep-sea)">
+    <div class="container">
+      <h2>New Construction Plumbing in Indore</h2>
+      <p>Trusted by builders, reliable for homeowners. Get a detailed quote for your project.</p>
+      <div class="cta-band__btns">
+        <a href="tel:+91XXXXXXXXXX" class="btn btn-primary">Call Now</a>
+        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20need%20a%20quote%20for%20new%20construction%20plumbing%20in%20Indore" class="btn btn-whatsapp" target="_blank" rel="noopener">WhatsApp for Quote</a>
+      </div>
+    </div>
+  </section>
+</Layout>

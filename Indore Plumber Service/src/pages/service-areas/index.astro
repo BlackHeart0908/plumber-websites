@@ -1,0 +1,79 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const cities = [
+  { name: 'Dewas', slug: 'dewas', desc: 'Plumber in Dewas — residential and industrial plumbing services.' },
+  { name: 'Ujjain', slug: 'ujjain', desc: 'Plumber in Ujjain — emergency and new construction plumbing.' },
+  { name: 'Pithampur', slug: 'pithampur', desc: 'Plumber in Pithampur — industrial and residential plumbing.' },
+  { name: 'Mhow', slug: 'mhow', desc: 'Plumber in Mhow — all plumbing services, fast response.' },
+  { name: 'Rau', slug: 'rau', desc: 'Plumber in Rau — local plumbing, emergency service available.' },
+];
+
+const localities = [
+  'Vijay Nagar', 'Palasia', 'Sudama Nagar', 'Annapurna', 'Bhawarkua',
+  'Nanda Nagar', 'MR-10', 'Scheme 54', 'AB Road', 'Rau',
+  'Nipania', 'Rajendra Nagar', 'Bicholi Hapsi', 'Aerodrome Road', 'Geeta Bhawan',
+];
+---
+
+<Layout
+  title="Plumber Service Areas — Indore, Dewas, Ujjain, Pithampur, Mhow, Rau"
+  description="Licensed plumber serving Indore and nearby cities — Dewas, Ujjain, Pithampur, Mhow, Rau. All Indore localities covered. 24/7 emergency response."
+>
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Where We Work</span>
+      <h1>Plumber Service Areas — Indore &amp; Nearby Cities</h1>
+      <p>We serve all of Indore and the surrounding region. Fast response — local knowledge — licensed team.</p>
+    </div>
+  </section>
+
+  <section class="section-pad" style="background:var(--white)">
+    <div class="container">
+      <div class="reveal">
+        <span class="eyebrow">Nearby Cities</span>
+        <h2>Plumber in Dewas, Ujjain, Pithampur, Mhow &amp; Rau</h2>
+        <span class="heading-rule"></span>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.25rem;margin-top:2rem">
+        {cities.map((city) => (
+          <a href={`/service-areas/${city.slug}`} class="card reveal" style="text-decoration:none">
+            <h3 style="color:var(--deep-sea);margin-bottom:0.4rem">Plumber in {city.name}</h3>
+            <p style="color:var(--steel);font-size:0.875rem;margin-bottom:1rem">{city.desc}</p>
+            <span style="font-size:0.85rem;font-weight:700;color:var(--copper)">View area page →</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad" style="background:var(--mist)">
+    <div class="container">
+      <div class="reveal">
+        <span class="eyebrow">Indore Localities</span>
+        <h2>All Indore Areas Covered</h2>
+        <span class="heading-rule"></span>
+        <p style="color:var(--steel)">We cover every part of Indore — from Vijay Nagar and Palasia to MR-10 and AB Road. If you're in Indore, we're your plumber.</p>
+      </div>
+      <div class="areas-grid" style="margin-top:2rem">
+        {localities.map((loc) => (
+          <div class="area-chip reveal">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 0 1-2.828 0l-4.243-4.243a8 8 0 1 1 11.314 0z"/><circle cx="12" cy="11" r="3"/></svg>
+            {loc}
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band" style="background:var(--deep-sea)">
+    <div class="container">
+      <h2>Your Local Plumber — Wherever You Are in Indore</h2>
+      <p>24/7 emergency service. Same-day appointments available. Licensed, upfront pricing, work warranty.</p>
+      <div class="cta-band__btns">
+        <a href="tel:+91XXXXXXXXXX" class="btn btn-primary">Call Now</a>
+        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20need%20a%20plumber%20in%20Indore" class="btn btn-whatsapp" target="_blank" rel="noopener">WhatsApp Us</a>
+      </div>
+    </div>
+  </section>
+</Layout>
