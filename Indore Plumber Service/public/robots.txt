@@ -1,4 +1,4 @@
+# DEMO MODE — not ready for search indexing yet
+# Change "Disallow: /" to "Allow: /" when going live with a real client
 User-agent: *
-Allow: /
-
-Sitemap: https://indoreplumberservice.pages.dev/sitemap-index.xml
+Disallow: /
